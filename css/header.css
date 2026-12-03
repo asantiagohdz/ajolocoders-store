@@ -4,6 +4,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  height: 65px;
 }
 nav ul {
   list-style: none;
@@ -17,4 +18,8 @@ nav ul li {
 nav ul li a {
   text-decoration: none;
   color: #007bff;
+}
+.logo {
+  height: 100%;
+  margin-right: 20px;
 }
