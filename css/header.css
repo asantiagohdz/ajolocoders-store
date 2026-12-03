@@ -1,6 +1,6 @@
 header {
-  background-color: var(--text-inverse);
-  border-bottom: 2px solid var(--text-primary);
+  background-color: var(--bg-primary);
+  border-bottom: 2px solid var(--border-primary);
   display: flex;
   justify-content: space-between;
   align-items: center;
