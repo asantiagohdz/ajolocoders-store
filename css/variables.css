@@ -1,0 +1,21 @@
+/* LIGHT MODE */
+:root {
+  --text-primary: #173B85;
+  --text-accent: #EC287C;
+  --text-secondary: #3B82F6;
+  --text-body: #0F172A;
+  --text-muted: #64748B;
+  --text-subtle: #94A3B8;
+  --text-inverse: #FFFFFF;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --text-primary: #F8FAFC;
+  --text-accent: #FF4D96;
+  --text-secondary: #BFDBFE;
+  --text-body: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-subtle: #64748B;
+  --text-inverse: #FFFFFF;
+}
