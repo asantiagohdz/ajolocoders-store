@@ -1,0 +1,65 @@
+[data-theme="light"] {
+  /* color texto */
+  --text-primary: #173B85;
+  --text-accent: #EC287C;
+  --text-secondary: #3B82F6;
+  --text-body: #0F172A;
+  --text-muted: #64748B;
+  --text-subtle: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  /* Fondos principales */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8FAFC;
+  --bg-tertiary: #F1F5F9;
+
+  /* Componentes */
+  --bg-card: #FFFFFF;
+  --bg-navbar: #FFFFFF;
+  --bg-footer: #F8FAFC;
+
+  /* Botones */
+  --bg-button-primary: #EC287C;
+  --bg-button-secondary: #173B85;
+
+  /* Efectos */
+  --bg-hover: #EFF6FF;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  /* bordes */
+  --border-primary: #173B85;
+
+}
+
+[data-theme="dark"] {
+    /* color texto */
+  --text-primary: #F8FAFC;
+  --text-accent: #FF4D96;
+  --text-secondary: #BFDBFE;
+  --text-body: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-subtle: #64748B;
+  --text-inverse: #FFFFFF;
+
+  /* Fondos principales */
+  --bg-primary: #080F1E;
+  --bg-secondary: #0F172A;
+  --bg-tertiary: #17243B;
+
+  /* Componentes */
+  --bg-card: #131F35;
+  --bg-navbar: #080F1E;
+  --bg-footer: #0B1425;
+
+  /* Botones */
+  --bg-button-primary: #FF4D96;
+  --bg-button-secondary: #3B82F6;
+
+  /* Efectos */
+  --bg-hover: #1E3150;
+  --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    /* bordes */
+  --border-primary: #1E3150;
+
+}
