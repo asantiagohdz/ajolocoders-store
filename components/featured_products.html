@@ -1,44 +1,128 @@
+<!-- 04. Productos destacados -->
+<section id="productos-destacados" class="featured-products container">
+    <p class="section-label">04 · FEATURED PRODUCTS</p>
+    <h2 class="section-title">Productos destacados</h2>
 
-    <!-- 04. Productos destacados -->
-            
-    <section id="productos-destacados"
-             class="featured-products container">
+    <!-- Contenedor: 2 cols (móvil) · 3 cols (≥768px) · 6 cols (≥1280px) -->
+    <div class="row row-cols-2 md:row-cols-3 xl:row-cols-6 g-2" id="productlist">
 
-        <p class="section-label">
-            04 · FEATURED PRODUCTS
-        </p>
+        <!-- Card 1 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
 
-        <h2 class="section-title">
-            Productos destacados
-        </h2>
+                <div class="product-image">
+                    <!-- <img src="" alt="Nombre del producto"> -->
+                </div>
 
-        <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-2"
-             id="productlist">
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-            <!-- JavaScript insertará aquí los productos -->
-            <script src="Js/Products.js"></script>
+        <!-- Card 2 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <div class="product-image"></div>
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-            <!-- Productos destacados -->
-        </section>
+        <!-- Card 3 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <div class="product-image"></div>
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-        <!-- 05. CUSTOMER REVIEWS -->
-        <section id="reviews">
-            <!-- Reseñas de clientes -->
-        </section>
+        <!-- Card 4 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <div class="product-image"></div>
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-        <!-- 06. BENEFITS -->
-        <section id="benefits">
-            <!-- Beneficios de la tienda -->
-        </section>
+        <!-- Card 5 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <div class="product-image"></div>
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-    </main>
+        <!-- Card 6 -->
+        <div class="col">
+            <article class="card h-100 product-card">
+                <button type="button" class="btn-solid theme-secondary btn-favorite" aria-label="Añadir a favoritos">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <div class="product-image"></div>
+                <div class="card-body">
+                    <h3 class="card-title product-name">Nombre del producto</h3>
+                    <div class="product-footer d-flex justify-content-between align-items-center">
+                        <span class="product-price">$000 MXN</span>
+                        <button type="button" class="btn-solid theme-primary btn-add-cart" aria-label="Añadir al carrito">
+                            <i class="bi bi-cart3"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
 
-    <!-- 07. FOOTER -->
-    <footer id="footer">
-        <!-- Contacto y redes sociales -->
-    </footer>
-
-    <script src="js/main.js"></script>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-</body>
-</html>
+    </div><!-- /#productlist -->
+</section>
