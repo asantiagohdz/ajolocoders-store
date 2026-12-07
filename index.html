@@ -6,7 +6,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reviews.css">
     <title>AjoloCoders | Código y cultura mexicana</title>
   </head>
   <body>
@@ -33,7 +33,87 @@
 
         <!-- 05. CUSTOMER REVIEWS -->
         <section id="reviews">
-          <!-- Reseñas de clientes -->
+          <div class="reviews-header">
+              <h2>Lo que dicen nuestros clientes </h2>
+              <p class="reviews-summary">
+                <strong id="reviewsAverage"></strong>
+                <span id="reviewsAverageStars" class="reviews-stars"></span>
+                <span id="reviewsTotal"></span>
+              </p>
+              <button type="button" id="openReviewForm" class="reviews-btn">Escribir reseña</button>
+            </div>
+
+            <div id="reviewsList" class="reviews-list">
+
+              <article class="review-card" data-rating="5">
+                <div class="review-avatar">A</div>
+                <div>
+                  <strong class="review-name">Anette M</strong>
+                  <span class="reviews-stars">★★★★★</span>
+                  <p class="review-comment">Me gustaron mucho los diseños de mis tazas super recomendada</p>
+                </div>
+              </article>
+
+              <article class="review-card" data-rating="5">
+                <div class="review-avatar">A</div>
+                <div>
+                  <strong class="review-name">Ana Gonzalez.</strong>
+                  <span class="reviews-stars">★★★★★</span>
+                  <p class="review-comment">los stickers son increibles</p>
+                </div>
+              </article>
+
+              <article class="review-card" data-rating="5">
+                <div class="review-avatar">C</div>
+                <div>
+                  <strong class="review-name">Cristian C</strong>
+                  <span class="reviews-stars">★★★★★</span>
+                  <p class="review-comment">Los productos de muy buena calidad</p>
+                </div>
+              </article>
+<!-- agrega reseña -->
+            <dialog id="reviewDialog">
+              <form id="reviewForm">
+                <h3>escribe una reseña para AjoloCoders</h3>
+
+                <label>Nombre
+                  <input type="text" id="reviewName" maxlength="30" placeholder="Anette Ejemplo" required>
+                </label>
+
+                <label>Calificación
+                  <select id="reviewRating">
+                    <option value="5">★★★★★</option>
+                    <option value="4">★★★★☆</option>
+                    <option value="3">★★★☆☆</option>
+                    <option value="2">★★☆☆☆</option>
+                    <option value="1">★☆☆☆☆</option>
+                  </select>
+                </label>
+
+                <label>Comentarios 
+                  <textarea id="reviewComment" rows="3" maxlength="150" placeholder="cuéntanos tu experiencia" required></textarea>
+                </label>
+
+                <div class="reviews-form-buttons">
+                  <button type="button" id="closeReviewForm" class="reviews-btn reviews-btn-light">Cerrar</button>
+                  <button type="submit" class="reviews-btn">Enviar</button>
+                </div>
+              </form>
+            </dialog>
+
+            <!-- se debe llenar la tarjeta vacia -->
+            <template id="reviewCardTemplate">
+              <article class="review-card">
+                <div class="review-avatar"></div>
+                <div>
+                  <strong class="review-name"></strong>
+                  <span class="reviews-stars"></span>
+                  <p class="review-comment"></p>
+                </div>
+              </article>
+            </template>
+
+            </div>
         </section>
 
         <!-- 06. BENEFITS -->
