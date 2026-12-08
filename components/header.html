@@ -1,10 +1,81 @@
 <header>
-    <img src="img/logos/ajolocoders_mascota_logo.png" alt="Logo de AjoloCoders" class="logo">
-    <nav>
-        <ul>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Tienda</a></li>
-            <li><a href="#">Nosotros</a></li>
-        </ul>
-    </nav>
+
+     <section class="d-flex">
+        <img class="talabera-header-img d-none lg:d-flex" src="img/logos/talabera-header-left.png" alt="talabera">    
+        <div class="drawer-menu ms-2 d-flex lg:d-none">
+            <button class="btn-icon drawer-button" type="button" data-bs-toggle="drawer" data-bs-target="#drawerExample" aria-controls="drawerExample">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+        <img src="img/logos/ajolocoders_mascota_logo.png" alt="Logo de AjoloCoders" class="desktop-logo">
+     </section>    
+
+    <dialog class="drawer drawer-start" id="drawerExample" aria-labelledby="drawerExampleLabel">        
+        <div class="drawer-header align-items-start flex-column">
+            <div class="text-end w-100">
+                <button type="button" class="btn-icon" data-bs-dismiss="drawer" aria-label="Close">
+                    <i class="bi bi-x"></i>
+                </button>
+            </div>
+            <img src="img/logos/ajolocoders_mascota_logo.png" alt="Logo de AjoloCoders" class="drawer-logo">          
+        </div>
+        <div class="drawer-body">
+            <div class="d-grid gap-2">
+                <button class="btn-solid justify-content-start" type="button">
+                    <div>
+                        <i class="bi bi-house"></i>
+                    </div>                    
+                    <div>Inicio</div>                    
+                </button>
+                <button class="btn-solid justify-content-start" type="button">
+                    <i class="bi bi-shop"></i>
+                    Tienda
+                </button>
+                <button class="btn-solid justify-content-start" type="button">
+                    <i class="bi bi-heart"></i>
+                    Favoritos
+                </button>                
+                <button class="btn-solid justify-content-start" type="button">
+                    <i class="bi bi-person"></i>
+                    Perfil
+                </button>
+                <button class="btn-solid justify-content-start" type="button">
+                    <i class="bi bi-gear"></i>
+                    Configuración
+                </button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- desktop -->
+    <section class="header-izquierda d-flex align-items-center">            
+        <nav class="header-nav d-none lg:d-flex">
+            <ul>
+                <li><a href="#" class="nav-link nav-link-active">Inicio</a></li>
+                <li><a href="#" class="nav-link">Tienda</a></li>
+                <li><a href="#" class="nav-link">Nosotros</a></l i>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- ELEMENTOS DE LA DERECHA -->
+    <div class="header-derecha">
+        <div class="buscador d-none xl:d-flex">
+            <input type="text" placeholder="Buscar productos...">
+            <button type="button">
+                <i class="bi bi-search"></i>
+            </button>
+        </div>
+
+        <div class="iconos-header">
+            <a href="#" class="f-flex xl:d-none"><i class="bi bi-search"></i></a>
+            
+            <a href="#" class="d-none lg:d-flex"><i class="bi bi-heart"></i></a>
+            <a href="#" class="d-none lg:d-flex"><i class="bi bi-person"></i></a>
+            <a href="#" ><i class="bi bi-cart3"></i></a>
+            <a href="#" ><i class="bi bi-sun"></i></a>
+        </div>
+        <img class="talabera-header-img d-none lg:d-flex" src="img/logos/talabera-header-right.png" alt="talabera">
+    </div>
+
 </header>
