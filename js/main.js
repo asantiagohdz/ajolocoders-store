@@ -9,7 +9,6 @@ fetch('components/heroBanner.html')
   .then(response => response.text())
   .then(data => {
     document.getElementById('hero').innerHTML = data;
-    console.log('Hero banner loaded successfully.', data);
   });
 
 fetch('components/footer.html')
@@ -29,3 +28,10 @@ fetch('components/benefits.html')
     .then(data => {
         document.getElementById('benefits').innerHTML = data;
     });
+
+fetch('components/reviews.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('reviews').innerHTML = data;
+    }); 
+    
