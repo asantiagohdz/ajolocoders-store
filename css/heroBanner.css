@@ -1,0 +1,120 @@
+/* @link https://utopia.fyi/type/calculator?c=320,16,1.2,1440,20,1.25,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+:root {
+  --step--2: clamp(0.6944rem, 0.6643rem + 0.1508vw, 0.8rem);
+  --step--1: clamp(0.8333rem, 0.7857rem + 0.2381vw, 1rem);
+  --step-0: clamp(1rem, 0.9286rem + 0.3571vw, 1.25rem);
+  --step-1: clamp(1.2rem, 1.0964rem + 0.5179vw, 1.5625rem);
+  --step-2: clamp(1.44rem, 1.2934rem + 0.733vw, 1.9531rem);
+  --step-3: clamp(1.728rem, 1.5242rem + 1.0192vw, 2.4414rem);
+  --step-4: clamp(2.0736rem, 1.7941rem + 1.3974vw, 3.0518rem);
+  --step-5: clamp(2.4883rem, 2.1094rem + 1.8948vw, 3.8147rem);
+}
+
+/* ---------- Celular (por defecto): apilado y centrado ---------- */
+.ajolote-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  overflow: hidden;
+  background: var(--bg-primary, #fbf7f1);
+}
+
+.ajolote-hero__text {
+  min-width: 0;
+  padding-bottom: 0.5rem;
+}
+
+.ajolote-hero__box {
+  padding: 24px 16px 18px 16px; /* Padding simétrico izquierda/derecha */
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ajolote-hero__title {
+  font-weight: 700;
+  color: #1b2a5e;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  white-space: normal; /* <-- Quita el nowrap en celular para que no empuje a la derecha */
+  font-size: clamp(1.6rem, 7vw, 3.2rem);
+}
+
+.ajolote-hero__subtitle {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: #1b2a5e;
+  line-height: 1.4;
+  white-space: normal; /* <-- Quita el nowrap en celular */
+  margin: 1.1rem auto 1rem;
+  font-size: clamp(0.95rem, 3.8vw, 1.25rem);
+}
+
+/* Botón */
+
+.ajolote-hero__btn svg {
+  flex-shrink: 0;
+}
+
+.ajolote-hero__img {
+  min-width: 0;
+}
+
+.ajolote-hero__img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 18%);
+}
+
+/* Color del botón (propiedades directas, funcionan en cualquier versión) */
+.btn.btn-ajolote {
+  background-color: #e6317d;
+  border-color: #e6317d;
+  color: #fff;
+}
+.btn.btn-ajolote:hover,
+.btn.btn-ajolote:focus {
+  background-color: #d1236c;
+  border-color: #d1236c;
+  color: #fff;
+}
+
+/* ---------- Tablet / escritorio: lado a lado ---------- */
+@media (min-width: 768px) {
+  .ajolote-hero {
+    grid-template-columns: minmax(0, 1fr) 68%; /* antes 60% */
+  }
+  .ajolote-hero__text {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    padding-bottom: 0;
+  }
+  .ajolote-hero__box {
+    margin-left: 1.5rem;
+    padding: 24px 0 18px 30px;
+    text-align: left;
+  }
+  .ajolote-hero__title {
+    text-align: left;
+    font-size: clamp(1.3rem, 3.2vw, 3.4rem);
+  }
+  .ajolote-hero__subtitle {
+    font-size: clamp(0.8rem, 1.45vw, 1.25rem);
+  }
+  .ajolote-hero__btn {
+    font-size: clamp(0.8rem, 1.3vw, 1.1rem);
+    padding: 0.65rem 1.5rem;
+  }
+  .ajolote-hero__img {
+    margin-left: -14%; /* antes -8% */
+  }
+  .ajolote-hero__img img {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 10%, rgba(0, 0, 0, 0.6) 24%, #000 42%);
+    mask-image: linear-gradient(to right, transparent 0%, transparent 10%, rgba(0, 0, 0, 0.6) 24%, #000 42%);
+  }
+
+  /* Alineación: centrado en celular */
+}
