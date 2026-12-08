@@ -99,12 +99,3 @@ nav ul li a {
   border: none;
   font-size: 24px;
 }
-
-@media (max-width: 1024px) {
-  .talabera-header-img {
-    display: none;
-  }
-  .buscador {
-    display: none;
-  }
-}
