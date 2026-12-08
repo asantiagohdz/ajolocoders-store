@@ -6,15 +6,7 @@
   --oscuro: #314981;
   --estrella: #c99719;
   --borde: #EADFFB;
-}
-
-body {
-  margin: 0;
-  background: #F3EDFF;
-  font-family: 'Poppins', sans-serif;
-  color: var(--oscuro);
-}
-
+} 
 
 .reviews {
   max-width: 1000px;
