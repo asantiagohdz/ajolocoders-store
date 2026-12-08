@@ -34,4 +34,15 @@ fetch('components/reviews.html')
     .then(data => {
         document.getElementById('reviews').innerHTML = data;
     }); 
-    
+// 03. CATEGORIES
+fetch('components/categories.html')
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Error al cargar categorías');
+        }
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById('categories').innerHTML = data;
+    })
+    .catch(error => console.error(error));
