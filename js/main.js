@@ -16,3 +16,9 @@ fetch('components/featured_products.html')
     .then(data => {
         document.getElementById('featured-products').innerHTML = data;
     });
+
+fetch('components/benefits.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('benefits').innerHTML = data;
+    });
