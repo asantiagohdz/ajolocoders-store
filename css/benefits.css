@@ -1,0 +1,61 @@
+
+/* Contenedor de beneficios */
+.benefits-section {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+/* Barra de beneficios */
+.benefits-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: var(--bg-card);
+    border: 1px solid var(--bg-tertiary);
+    border-radius: 12px;
+    padding: 12px 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Elementos de beneficios */
+.benefits-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex: 1;
+    padding: 8px 15px;
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Separadores */
+.benefits-item:not(:last-child) {
+    border-right: 1px solid var(--bg-tertiary);
+}
+
+/* Iconos */
+.benefits-item i {
+    font-size: 27px;
+    color: var(--text-accent);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .benefits-container {
+        flex-direction: column;
+    }
+
+    .benefits-item {
+        justify-content: flex-start;
+        width: 100%;
+        padding: 12px;
+    }
+
+    .benefits-item:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid var(--bg-tertiary);
+    }
+}
