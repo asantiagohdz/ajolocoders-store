@@ -33,7 +33,7 @@ nav ul li a {
   background-color: var(--bg-button-primary);
 }
 .desktop-logo {
-  width: 200px;
+  width: 170px;
   height: max-content;
   margin-right: 20px;
 }
@@ -99,4 +99,10 @@ nav ul li a {
   color: var(--text-primary);
   border: none;
   font-size: 24px;
+}
+
+@media (min-width: 440px) {
+  .desktop-logo {
+    width: 200px;
+  }
 }
