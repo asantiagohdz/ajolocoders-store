@@ -14,3 +14,12 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-body);
 }
+
+/* Posible implementación que podriamos añadir al codigo para optimizar navegacion en celulares, pendiente revisar.
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+*/
