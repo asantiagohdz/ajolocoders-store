@@ -1,0 +1,32 @@
+
+#logMen .user-toggle {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: #173B85;
+  font-size: 1.4rem;
+}
+
+#logMen .user-toggle:hover {
+  color: #c01d64;
+}
+
+
+#logMen .menu {
+  color-scheme: light;
+  background: #fff;
+  border: 1px solid #EADFFB;
+  border-radius: 12px;
+}
+
+
+#logMen .menu-item {
+  color: #173B85;
+  font-family: 'Poppins', sans-serif;
+  font-size: .95rem;
+}
+
+#logMen .menu-item:hover {
+  background: #F7F5FF;
+  color: #c01d64;
+}
