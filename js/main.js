@@ -34,6 +34,7 @@ fetch('components/reviews.html')
     .then(data => {
         document.getElementById('reviews').innerHTML = data;
     }); 
+    
 // 03. CATEGORIES
 fetch('components/categories.html')
     .then(response => {
