@@ -11,4 +11,55 @@ h1, h2, h3 {
 body {
   background-color: var(--bg-primary);
   color: var(--text-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+h1 {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+h2 {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 1.375rem;
+}
+
+h3 {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.highlight {
+  color: var(--text-accent);
+}
+
+p {
+  color: var(--text-body);
+}
+
+.description {
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--text-secondary);
+}
+
+button {
+  color: var(--text-inverse);
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+.section-title {
+  display: flex;
+}
+.section-container {
+    padding: 20px 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
