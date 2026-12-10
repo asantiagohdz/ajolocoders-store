@@ -14,21 +14,6 @@
   padding: 0 16px;
 }
 
-.reviews-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 11px 24px;
-  margin-bottom: 19px;
-}
-
-.reviews-header h2 {
-  margin: 0;
-  font-family: 'Roboto Slab', serif;
-  font-size: 1.5rem;
-  color: var(--azul);
-}
-
 .reviews-summary {
   margin: 0;
   color: var(--gris);
@@ -82,8 +67,8 @@
   scroll-snap-align: start;
   display: flex;
   gap: 12px;
-  background: #fff;
-  border: 1px solid var(--borde);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
   border-radius: 14px;
   padding: 16px;
 }
@@ -100,14 +85,14 @@
 
 
 .review-name {
-  color: var(--azul);
+  color: var(--text-primary);
   font-size: .9rem;
   margin-right: 6px;
 }
 
 .review-comment {
   margin: 4px 0 0;
-  color: var(--gris);
+  color: var(--text-muted);
   font-size: .9rem;
   line-height: 1.5;
 }

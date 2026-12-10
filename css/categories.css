@@ -5,33 +5,23 @@
     --ajc-pink: #fcf0f4;
     --ajc-lilac: #f2ecfa;
     --ajc-sky: #eaf4fb;
-    padding-top: 12px;
-    padding-bottom: 14px;
 }
 .ajc-categories *, .ajc-categories *::before, .ajc-categories *::after {
     box-sizing: border-box;
 }
-.ajc-categories__heading {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 7px;
-}
+
 .ajc-categories__heading h2 {
     display: flex;
     align-items: center;
     gap: 3px;
-    color: var(--ajc-blue);
-    font-size: 1.2rem;
     line-height: 1.2;
-    font-weight: 800;
     margin: 0;
     white-space: nowrap;
 }
 .ajc-ornament { width: 25px; height: 20px; flex-shrink: 0; }
 .ajc-ornament:last-child { transform: scaleX(-1); }
 .ajc-categories__line { flex: 1; height: 1px; background: var(--ajc-blue); opacity: .45; }
-.ajc-categories__all { font-size: .75rem; font-weight: 600; color: var(--ajc-blue); text-decoration: none; }
+.ajc-categories__all { font-size: 1rem; font-weight: 600; color: var(--ajc-blue); text-decoration: none; }
 .ajc-categories__all:hover { text-decoration: underline; }
 .ajc-categories__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .ajc-category {
@@ -54,8 +44,8 @@
 .ajc-category:focus-visible, .ajc-categories__all:focus-visible { outline: 2px solid var(--ajc-blue); outline-offset: 3px; }
 .ajc-category__icon { display: block; width: 48px; height: 48px; flex: 0 0 48px; }
 .ajc-category__text { flex: 1; min-width: 0; }
-.ajc-category__text h3 { font-family: inherit; color: var(--ajc-blue); font-size: .84rem; font-weight: 700; line-height: 1.15; margin: 0 0 3px; }
-.ajc-category__text p { color: var(--ajc-ink); font-size: .65rem; line-height: 1.25; margin: 0; }
+.ajc-category__text h3 { font-family: inherit; color: var(--ajc-blue); font-size: 1.25rem; font-weight: 700; line-height: 1.15; margin: 0 0 3px; }
+.ajc-category__text p { color: var(--ajc-ink); font-size: 1rem; line-height: 1.25; margin: 0; }
 .ajc-category__arrow { font-size: 1.25rem; line-height: 1; flex-shrink: 0; }
 [data-theme="dark"] .ajc-categories { --ajc-pink: #422c42; --ajc-lilac: #382e50; --ajc-sky: #293c55; }
 @media (max-width: 991px) { .ajc-categories__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -63,6 +53,6 @@
     .ajc-categories__grid { grid-template-columns: 1fr; }
     .ajc-categories__heading { flex-wrap: wrap; gap: 6px; }
     .ajc-categories__line { min-width: 8px; }
-    .ajc-categories__all { font-size: .68rem; }
+    .ajc-categories__all { font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .ajc-category { transition: none; } .ajc-category:hover { transform: none; } }
