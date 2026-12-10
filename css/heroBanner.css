@@ -33,8 +33,6 @@
 }
 
 .ajolote-hero__title {
-  font-weight: 700;
-  color: #1b2a5e;
   line-height: 1.1;
   letter-spacing: -0.01em;
   white-space: normal; /* <-- Quita el nowrap en celular para que no empuje a la derecha */
@@ -42,9 +40,8 @@
 }
 
 .ajolote-hero__subtitle {
-  font-family: "Poppins", sans-serif;
   font-weight: 400;
-  color: #1b2a5e;
+  color: var(--text-body);
   line-height: 1.4;
   white-space: nowrap; /* <-- Quita el nowrap en celular */
   margin: 1.1rem auto 1rem;
