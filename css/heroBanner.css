@@ -16,7 +16,8 @@
   grid-template-columns: 1fr;
   align-items: center;
   overflow: hidden;
-  background: var(--bg-primary, #fbf7f1);
+  background: #fbf7f1;
+  position: relative;
 }
 
 .ajolote-hero__text {
@@ -25,7 +26,7 @@
 }
 
 .ajolote-hero__box {
-  padding: 24px 16px 18px 16px; /* Padding simétrico izquierda/derecha */
+  padding: 8px 0 8px 0; /* Padding simétrico izquierda/derecha */
   text-align: center;
   width: 100%;
   box-sizing: border-box;
@@ -42,9 +43,9 @@
   font-weight: 400;
   color: var(--text-body);
   line-height: 1.4;
-  white-space: normal; /* <-- Quita el nowrap en celular */
+  white-space: nowrap; /* <-- Quita el nowrap en celular */
   margin: 1.1rem auto 1rem;
-  font-size: clamp(0.95rem, 3.8vw, 1.25rem);
+  font-size: clamp(0.85rem, 1.6vw, 1.25rem);
 }
 
 /* Botón */
@@ -67,6 +68,7 @@
 
 /* Color del botón (propiedades directas, funcionan en cualquier versión) */
 .btn.btn-ajolote {
+  font-size: clamp(0.9rem, 1.4vw, 1.05rem);
   background-color: #e6317d;
   border-color: #e6317d;
   color: #fff;
@@ -114,4 +116,17 @@
   }
 
   /* Alineación: centrado en celular */
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .ajolote-hero {
+    grid-template-columns: minmax(0, 1fr) 64%; /* antes 58% */
+  }
+  .ajolote-hero__img {
+    margin-left: -9%; /* antes -4% */
+  }
+  .ajolote-hero__img img {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 6%, rgba(0, 0, 0, 0.6) 18%, #000 36%);
+    mask-image: linear-gradient(to right, transparent 0%, transparent 6%, rgba(0, 0, 0, 0.6) 18%, #000 36%);
+  }
 }

@@ -1,0 +1,22 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Aquí van los estilos de nuestra barra de navegación */
+header {
+}
+
+/* ==================== MIS ESTILOS (JOSEPH) - HISTORIA ==================== */
+/* Uso el prefijo "jo-" para no mezclar mis clases con las de David */
+.jo-historia {
+}
+/* ==================== FIN DE MIS ESTILOS ================================= */
+
+/* ==================== ESTILOS DE DAVID - TARJETAS ======================= */
+/* David usa el prefijo "da-" para sus clases */
+.da-equipo {
+}
+/* ==================== FIN ESTILOS DE DAVID ============================== */
