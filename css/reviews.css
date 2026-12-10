@@ -6,15 +6,8 @@
   --oscuro: #314981;
   --estrella: #c99719;
   --borde: #EADFFB;
-}
-
-body {
-  margin: 0;
-  background: #F3EDFF;
-  font-family: 'Poppins', sans-serif;
-  color: var(--oscuro);
-}
-
+  margin-top: 64px;
+} 
 
 .reviews {
   max-width: 1000px;
@@ -76,18 +69,12 @@ body {
 
 .reviews-list {
   display: flex;
-  flex-wrap: nowrap;            
+  flex-direction: column; 
   gap: 16px;
   padding: 4px 2px 14px;
-  overflow-x: auto;          
-  scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-   scrollbar-color: #CBD5E1 transparent;
 }
 
 .review-card {
-  flex: 0 0 min(320px, 86%);    
-  scroll-snap-align: start;
   display: flex;
   gap: 12px;
   background: #fff;
@@ -171,4 +158,84 @@ textarea {
   display: flex;
   justify-content: flex-end;
   gap: 10px;
+}
+
+
+#reviewDialog {
+  background: #FFFFFF;
+  width: min(92vw, 400px);
+  border: 2px solid #f0d8e8;
+  border-radius: 16px;
+  padding: 0;
+  color: inherit;
+}
+
+#reviewDialog::backdrop {
+  background: rgba(228, 233, 245, 0.5);
+  backdrop-filter: none;
+}
+
+@media (min-width: 992px) {
+  .reviews-list {
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: #CBD5E1 transparent;
+  }
+
+  .review-card {
+    flex: 0 0 320px;
+    scroll-snap-align: start;
+  }
+}
+
+
+#reviewDialog {
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
+}
+
+#reviewForm,
+#reviewForm label {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+#reviewForm input,
+#reviewForm select,
+#reviewForm textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+#reviewForm textarea {
+  resize: vertical;
+}
+
+
+@media (max-width: 576px) {
+  #reviewForm {
+    padding: 16px;
+    gap: 10px;
+  }
+
+  #reviewForm h3 {
+    font-size: 1.1rem;
+  }
+
+  #reviewForm input,
+  #reviewForm select,
+  #reviewForm textarea {
+    font-size: 1rem; 
+  }
+
+  .reviews-form-buttons {
+    flex-direction: column-reverse;
+  }
+
+  .reviews-form-buttons .reviews-btn {
+    width: 100%;
+  }
 }
