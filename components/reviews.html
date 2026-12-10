@@ -1,80 +1,81 @@
 <section class="container section-container">
-          <div class="section-heading">
-            <h2 class="section-title">Lo que dicen nuestros clientes </h2>            
+    <div class="section-heading">
+      <h2 class="section-title">Lo que dicen nuestros clientes </h2>            
+    </div>
+
+    <div class="section-heading">
+      <button type="button" id="openReviewForm" class="reviews-btn" data-bs-toggle="dialog" data-bs-target="#reviewDialog">Escribir reseña</button>
+    </div>
+
+    <div id="reviewsList" class="reviews-list">
+
+      <article class="review-card" data-rating="5">
+        <img class="photo" src="img/reviews/person3.JPG" alt="foto de monica" width="64" height="64">
+        <div>
+          <strong class="review-name">Monica H</strong>
+          <span class="reviews-stars">★★★★★</span>
+          <p class="review-comment">Me gustaron mucho los diseños de mis tazas, super recomendada!</p>
+        </div>
+      </article>
+
+      <article class="review-card" data-rating="5">
+        <img class="photo" src="img/reviews/person1.jpg" alt="Foto deAna Gonzalez" width="64" height="64">
+        <div>
+          <strong class="review-name">Ana Gonzalez.</strong>
+          <span class="reviews-stars">★★★★★</span>
+          <p class="review-comment">Los stickers son increibles</p>
+        </div>
+      </article>
+
+      <article class="review-card" data-rating="5">
+        <img class="photo" src="img/reviews/person2.jpg" alt="Foto de Cristian C" width="64" height="64">
+        <div>
+          <strong class="review-name">Cristian C</strong>
+          <span class="reviews-stars">★★★★★</span>
+          <p class="review-comment">Los productos de muy buena calidad</p>
+        </div>
+      </article>
+
+      <!-- se debe llenar la tarjeta vacia -->
+      <template id="reviewCardTemplate">
+        <article class="review-card">
+          <img class="photo" src="img/default.jpg" alt="" width="64" height="64">
+          <div>
+            <strong class="review-name"></strong>
+            <span class="reviews-stars"></span>
+            <p class="review-comment"></p>
           </div>
-          <div class="section-heading">
-            <button type="button" id="openReviewForm" class="reviews-btn" >Escribir reseña</button>
-          </div>
+        </article>
+      </template>
 
-            <div id="reviewsList" class="reviews-list">
+    </div>
 
-              <article class="review-card" data-rating="5">
-                <img class="photo" src="img/reviews/person3.JPEG" alt="foto de anette" width="64" height="64">
-                <div>
-                  <strong class="review-name">Anette M</strong>
-                  <span class="reviews-stars">★★★★★</span>
-                  <p class="review-comment">Me gustaron mucho los diseños de mis tazas super recomendada</p>
-                </div>
-              </article>
+    <dialog class="dialog" id="reviewDialog">
+      <form id="reviewForm">
+            <h3>Escribe una reseña para AjoloCoders</h3>
 
-              <article class="review-card" data-rating="5">
-                <img class="photo" src="img/reviews/person1.jpg" alt="Foto deAna Gonzalez" width="64" height="64">
-                <div>
-                  <strong class="review-name">Ana Gonzalez.</strong>
-                  <span class="reviews-stars">★★★★★</span>
-                  <p class="review-comment">los stickers son increibles</p>
-                </div>
-              </article>
+            <label>Nombre
+              <input type="text" id="reviewName" maxlength="30" placeholder="AnaEjem" required>
+            </label>
 
-              <article class="review-card" data-rating="5">
-              <img class="photo" src="img/reviews/person2.jpg" alt="Foto de Cristian C" width="64" height="64">
-                <div>
-                  <strong class="review-name">Cristian C</strong>
-                  <span class="reviews-stars">★★★★★</span>
-                  <p class="review-comment">Los productos de muy buena calidad</p>
-                </div>
-              </article>
-            <!-- agrega reseña -->
-            <dialog id="reviewDialog">
-              <form id="reviewForm">
-                <h3>Escribe una reseña para AjoloCoders</h3>
+            <label>Calificación
+              <select id="reviewRating">
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★</option>
+                <option value="3">★★★</option>
+                <option value="2">★★</option>
+                <option value="1">★</option>
+              </select>
+            </label>
+            <label>Agrega una foto<input type="file" id="fPhoto" accept="image/*"></label>
+            <label>Comentarios
+              <textarea id="reviewComment" rows="3" maxlength="150" placeholder="cuéntanos tu experiencia" required></textarea>
+            </label>
 
-                <label>Nombre
-                  <input type="text" id="reviewName" maxlength="30" placeholder="Anette Ejemplo" required>
-                </label>
-
-                <label>Calificación
-                  <select id="reviewRating">
-                    <option value="5">★★★★★</option>
-                      <option value="4">★★★★</option>
-                      <option value="3">★★★</option>
-                      <option value="2">★★</option>
-                    <option value="1">★</option>
-                  </select>
-                </label>
-                <label>Agrega una foto<input type="file" id="fPhoto" accept="image/*"></label>
-                <label>Comentarios 
-                  <textarea id="reviewComment" rows="3" maxlength="150" placeholder="cuéntanos tu experiencia" required></textarea>
-                </label>
-
-                <div class="reviews-form-buttons">
-                  <button type="button" id="closeReviewForm" class="reviews-btn reviews-btn-light">Cerrar</button>
-                  <button type="submit" class="reviews-btn">Enviar</button>
-                </div>
-              </form>
-            </dialog>
-
-            <!-- se debe llenar la tarjeta vacia -->
-            <template id="reviewCardTemplate">
-              <article class="review-card">
-              <img class="photo" src="img/default.jpg" alt="" width="64" height="64">
-                <div>
-                  <strong class="review-name"></strong>
-                  <span class="reviews-stars"></span>
-                  <p class="review-comment"></p>
-                </div>
-              </article>
-            </template>
-
+            <div class="reviews-form-buttons">
+              <button type="button" id="closeReviewForm" class="reviews-btn reviews-btn-light" data-bs-dismiss="dialog">Cerrar</button>
+              <button type="submit" class="reviews-btn">Enviar</button>
             </div>
+          </form>
+    </dialog>
 </section>   
