@@ -1,4 +1,58 @@
-
+#loginDialog, #registerDialog {
+  width: min(92vw, 380px);
+  border: 0;
+  border-radius: 24px;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 24px 60px rgba(23, 59, 133, .25);
+}
+:is(#loginDialog, #registerDialog) .dialog-header {
+  border: 0;
+  background: #fff;
+}
+:is(#loginDialog, #registerDialog) .dialog-title {
+  margin: 0;
+  font-family: 'Roboto Slab', serif;
+  font-size: 1.4rem;
+  color: #173B85;
+}
+:is(#loginDialog, #registerDialog) .form-label {
+  color: #173B85;
+  font-size: .85rem;
+  font-weight: 500;
+}
+:is(#loginDialog, #registerDialog) .form-control {
+  background: #F7F5FF;
+  border: 1px solid #EADFFB;
+  border-radius: 12px;
+}
+:is(#loginDialog, #registerDialog) .form-control:focus {
+  background: #fff;
+  border-color: #c01d64;
+  box-shadow: 0 0 0 3px rgba(192, 29, 100, .15);
+  outline: 0;
+}
+:is(#loginDialog, #registerDialog) .dialog-footer {
+  flex-direction: column-reverse;
+  align-items: stretch;
+  gap: 4px;
+  border: 0;
+  padding-top: 0;
+}
+:is(#loginDialog, #registerDialog) .btn-solid {
+  justify-content: center;
+  margin: 0;
+  border-radius: 999px;
+}
+:is(#loginDialog, #registerDialog) .theme-primary {
+  background: #c01d64;
+  border-color: #c01d64;
+  color: #fff;
+}
+:is(#loginDialog, #registerDialog) .theme-secondary {
+  background: transparent;
+  border-color: transparent;
+  color: #173B85;
+}
 #logMen .user-toggle {
   background: transparent;
   border: 0;
@@ -7,26 +61,31 @@
   font-size: 1.4rem;
 }
 
-#logMen .user-toggle:hover {
-  color: #c01d64;
-}
 
-
-#logMen .menu {
+#logMen .menu, #loginDialog, #registerDialog {
   color-scheme: light;
+}
+#logMen .menu {
   background: #fff;
   border: 1px solid #EADFFB;
-  border-radius: 12px;
 }
-
-
 #logMen .menu-item {
   color: #173B85;
-  font-family: 'Poppins', sans-serif;
   font-size: .95rem;
 }
-
 #logMen .menu-item:hover {
   background: #F7F5FF;
   color: #c01d64;
+}
+
+
+:is(#loginDialog, #registerDialog) .dialog-header {
+  position: relative;
+  justify-content: center;
+}
+:is(#loginDialog, #registerDialog) .btn-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  margin: 0;
 }

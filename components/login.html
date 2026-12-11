@@ -1,9 +1,55 @@
-<div id="logMen">
-  <button class="btn-solid theme-primary user-toggle" type="button" data-bs-toggle="menu" aria-expanded="false" aria-label="cuentausu">
-    <i class="bi bi-person"></i>
-  </button>
-  <div class="menu">
-    <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">Iniciar sesion</a>
-    <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#registerDialog">Crear cuenta</a>
+<dialog class="dialog auth-dialog" id="loginDialog" aria-labelledby="loginTitle">
+  <div class="dialog-header">
+    <h1 class="dialog-title" id="loginTitle">Iniciar sesión</h1>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Cerrar"></button>
   </div>
-</div>
+  <div class="dialog-body">
+    <form id="loginForm" method="post">
+      <div class="mb-3">
+        <label class="form-label" for="loginEmail">Correo electrónico</label>
+        <input type="email" class="form-control" id="loginEmail" name="email"  required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="loginPassword">Contraseña</label>
+        <input type="password" class="form-control" id="loginPassword" name="password" autocomplete="current-password" required>
+      </div>
+      <p id="loginMessage" role="status"></p>
+    </form>
+  </div>
+  <div class="dialog-footer">
+    <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cerrar</button>
+    <button type="submit" class="btn-solid theme-primary" form="loginForm">Entrar</button>
+  </div>
+</dialog>
+
+<dialog class="dialog auth-dialog" id="registerDialog" aria-labelledby="registerTitle">
+  <div class="dialog-header">
+    <h1 class="dialog-title" id="registerTitle">Crear cuenta</h1>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Cerrar"></button>
+  </div>
+  <div class="dialog-body">
+    <form id="registerForm" method="post">
+      <div class="mb-3">
+        <label class="form-label" for="registerName">Nombre</label>
+        <input type="text" class="form-control" id="registerName" name="name" autocomplete="name" maxlength="30" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="registerEmail">Correo electrónico</label>
+        <input type="email" class="form-control" id="registerEmail" name="email" autocomplete="email" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="registerPassword">Contraseña</label>
+        <input type="password" class="form-control" id="registerPassword" name="password" autocomplete="new-password" minlength="8" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="registerConfirm">Confirmar contraseña</label>
+        <input type="password" class="form-control" id="registerConfirm" name="confirm" autocomplete="new-password" minlength="8" required>
+      </div>
+      <p id="registerMessage" role="status"></p>
+    </form>
+  </div>
+  <div class="dialog-footer">
+    <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cerrar</button>
+    <button type="submit" class="btn-solid theme-primary" form="registerForm">Crear cuenta</button>
+  </div>
+</dialog>
