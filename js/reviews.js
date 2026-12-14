@@ -1,4 +1,3 @@
-
 const reviewsList = document.getElementById("reviewsList");
 const reviewDialog = document.getElementById("reviewDialog");
 const reviewForm = document.getElementById("reviewForm");
@@ -13,14 +12,14 @@ function updateReviewsSummary() {
   cards.forEach(card => sum += Number(card.dataset.rating));
   const average = cards.length ? sum / cards.length : 0;
 
-  document.getElementById("reviewsAverage").textContent = average.toFixed(1);
-  document.getElementById("reviewsAverageStars").textContent = stars(Math.round(average));
+
+  const avgEl = document.getElementById("reviewsAverage");
+  const avgStarsEl = document.getElementById("reviewsAverageStars");
+  if (avgEl) avgEl.textContent = average.toFixed(1);
+  if (avgStarsEl) avgStarsEl.textContent = stars(Math.round(average));
 
 }
 
-
-document.getElementById("openReviewForm").addEventListener("click", () => reviewDialog.showModal());
-document.getElementById("closeReviewForm").addEventListener("click", () => reviewDialog.close());
 
 
 reviewForm.addEventListener("submit", event => {
@@ -44,9 +43,9 @@ reviewForm.addEventListener("submit", event => {
     photo.src = URL.createObjectURL(photoFile);
   }
 
-  reviewsList.prepend(card); // la nueva va al inicio
+  reviewsList.prepend(card); 
   reviewForm.reset();
-  reviewDialog.close();
+  document.getElementById("closeReviewForm").click(); 
   updateReviewsSummary();
 });
 

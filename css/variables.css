@@ -28,6 +28,7 @@
 
   /* bordes */
   --border-primary: #173B85;
+  --border-card: #c4d8eb;
 
 }
 
@@ -61,5 +62,7 @@
 
     /* bordes */
   --border-primary: #1E3150;
+  --border-card: #1E3150;
+
 
 }
