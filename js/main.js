@@ -47,3 +47,10 @@ fetch('components/categories.html')
         document.getElementById('categories').innerHTML = data;
     })
     .catch(error => console.error(error));
+
+
+fetch('components/login.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('forms').innerHTML = data;
+    }); 
