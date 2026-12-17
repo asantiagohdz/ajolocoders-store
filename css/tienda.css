@@ -1,0 +1,8 @@
+.accordion-item, .accordion-header {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+.card {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
