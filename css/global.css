@@ -10,6 +10,14 @@ h3 {
   font-family: "Roboto Slab", serif;
 }
 
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
 body {
   background-color: var(--bg-primary);
   color: var(--text-body);
@@ -25,6 +33,12 @@ iframe {
   height: auto;
 }
 */
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
 
 h1 {
   color: var(--text-primary);
