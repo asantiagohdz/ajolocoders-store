@@ -54,6 +54,7 @@ h2 {
 h3 {
   color: var(--text-primary);
   font-weight: 600;
+  font-size: 1.25rem;
 }
 
 .highlight {
@@ -88,4 +89,12 @@ button {
     padding: 20px 15px;
     margin-top: 20px;
     margin-bottom: 20px;
+}
+.check, .radio {
+  background-color: var(--bg-card);
+  border-color: var(--border-primary);
+}
+.check:checked, .radio:checked  {
+  background-color: var(--text-accent);
+  border-color: var(--text-accent);
 }
