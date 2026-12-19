@@ -1,3 +1,6 @@
+import { NavLink } from "react-router";
+import "./header.css";
+
 function Header() {
   return (
     <>
@@ -81,19 +84,34 @@ function Header() {
           <nav className="header-nav d-none lg:d-flex">
             <ul>
               <li>
-                <a href="index.html" className="nav-link nav-link-active">
+                <NavLink
+                  to="/home"
+                  className={({ isActive }) =>
+                    isActive ? "nav-link nav-link-active" : "nav-link"
+                  }
+                >
                   Inicio
-                </a>
+                </NavLink>
               </li>
               <li>
-                <a href="tienda.html" className="nav-link">
+                <NavLink
+                  to="/store"
+                  className={({ isActive }) =>
+                    isActive ? "nav-link nav-link-active" : "nav-link"
+                  }
+                >
                   Tienda
-                </a>
+                </NavLink>
               </li>
               <li>
-                <a href="sobre-nosotros.html" className="nav-link">
+                <NavLink
+                  to="/about-us"
+                  className={({ isActive }) =>
+                    isActive ? "nav-link nav-link-active" : "nav-link"
+                  }
+                >
                   Nosotros
-                </a>
+                </NavLink>
               </li>
             </ul>
           </nav>

@@ -6,6 +6,8 @@
   font-family: "Poppins", sans-serif;
   border-top: 2px solid var(--border-primary, #173b85);
   box-sizing: border-box;
+  position: absolute;
+  bottom: 0;
 }
 
 .footer-container {
