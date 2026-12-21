@@ -6,7 +6,7 @@ function AppLayout() {
   return (
     <>
       <Header/>
-      <Outlet></Outlet>
+        <Outlet></Outlet>
       <Footer/>
     </>
   );
