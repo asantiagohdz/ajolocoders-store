@@ -1,65 +1,65 @@
 [data-theme="light"] {
-  /* color texto */
-  --text-primary: #173b85;
-  --text-accent: #ec287c;
-  --text-secondary: #3b82f6;
-  --text-body: #0f172a;
-  --text-muted: #64748b;
-  --text-subtle: #94a3b8;
-  --text-inverse: #ffffff;
+    /* color texto */
+    --text-primary: #173b85;
+    --text-accent: #ec287c;
+    --text-secondary: #3b82f6;
+    --text-body: #0f172a;
+    --text-muted: #64748b;
+    --text-subtle: #94a3b8;
+    --text-inverse: #ffffff;
 
-  /* Fondos principales */
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8fafc;
-  --bg-tertiary: #f1f5f9;
+    /* Fondos principales */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-tertiary: #f1f5f9;
 
-  /* Componentes */
-  --bg-card: #ffffff;
-  --bg-navbar: #ffffff;
-  --bg-footer: #f8fafc;
+    /* Componentes */
+    --bg-card: #ffffff;
+    --bg-navbar: #ffffff;
+    --bg-footer: #f8fafc;
 
-  /* Botones */
-  --bg-button-primary: #ec287c;
-  --bg-button-secondary: #173b85;
+    /* Botones */
+    --bg-button-primary: #ec287c;
+    --bg-button-secondary: #173b85;
 
-  /* Efectos */
-  --bg-hover: #eff6ff;
-  --bg-overlay: rgba(15, 23, 42, 0.5);
+    /* Efectos */
+    --bg-hover: #eff6ff;
+    --bg-overlay: rgba(15, 23, 42, 0.5);
 
-  /* bordes */
-  --border-primary: #173b85;
-  --border-card: #c4d8eb;
+    /* bordes */
+    --border-primary: #173b85;
+    --border-card: #c4d8eb;
 }
 
 [data-theme="dark"] {
-  /* color texto */
-  --text-primary: #f8fafc;
-  --text-accent: #ff4d96;
-  --text-secondary: #bfdbfe;
-  --text-body: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-subtle: #64748b;
-  --text-inverse: #ffffff;
+    /* color texto */
+    --text-primary: #f8fafc;
+    --text-accent: #ff4d96;
+    --text-secondary: #bfdbfe;
+    --text-body: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-subtle: #64748b;
+    --text-inverse: #ffffff;
 
-  /* Fondos principales */
-  --bg-primary: #080f1e;
-  --bg-secondary: #0f172a;
-  --bg-tertiary: #17243b;
+    /* Fondos principales */
+    --bg-primary: #080f1e;
+    --bg-secondary: #0f172a;
+    --bg-tertiary: #17243b;
 
-  /* Componentes */
-  --bg-card: #131f35;
-  --bg-navbar: #080f1e;
-  --bg-footer: #0b1425;
+    /* Componentes */
+    --bg-card: #131f35;
+    --bg-navbar: #080f1e;
+    --bg-footer: #0b1425;
 
-  /* Botones */
-  --bg-button-primary: #ff4d96;
-  --bg-button-secondary: #3b82f6;
+    /* Botones */
+    --bg-button-primary: #ff4d96;
+    --bg-button-secondary: #3b82f6;
 
-  /* Efectos */
-  --bg-hover: #1e3150;
-  --bg-overlay: rgba(0, 0, 0, 0.7);
+    /* Efectos */
+    --bg-hover: #1e3150;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
 
-  /* bordes */
-  --border-primary: #1e3150;
-  --border-card: #1e3150;
+    /* bordes */
+    --border-primary: #1e3150;
+    --border-card: #1e3150;
 }

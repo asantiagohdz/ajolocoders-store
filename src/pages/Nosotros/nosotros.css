@@ -1,0 +1,166 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Aquí van los estilos de nuestra barra de navegación */
+header {
+}
+
+/* ==================== MIS ESTILOS (JOSEPH) - HISTORIA ==================== */
+/* Uso el prefijo "jo-" para no mezclar mis clases con las de David */
+.jo-historia {
+}
+/* ==================== FIN DE MIS ESTILOS ================================= */
+
+/* ==================== ESTILOS DE DAVID - TARJETAS ======================= */
+/* David usa el prefijo "da-" para sus clases */
+.da-equipo {
+    width: 100%;
+    max-width: 100%;
+    padding: 80px 6%;
+    background-color: var(--bg-secondary);
+    overflow-x: clip;
+}
+
+.da-equipo-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.da-equipo-header {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.da-equipo-label {
+    color: var(--text-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.da-equipo-header h2 {
+    margin: 12px 0;
+    color: var(--text-primary);
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.da-equipo-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.da-equipo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.da-equipo-card {
+    display: flex;
+    min-width: 0;
+    min-height: 190px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 30px 20px;
+    border: 1px solid var(--border-card);
+    border-radius: 16px;
+    background-color: var(--bg-card);
+    text-align: center;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.da-equipo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23, 59, 133, 0.12);
+}
+
+.da-equipo-avatar {
+    display: flex;
+    width: 76px;
+    height: 76px;
+    flex: 0 0 76px;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid var(--bg-hover);
+    border-radius: 50%;
+    background: var(--bg-button-secondary);
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.da-equipo-card:nth-child(even) .da-equipo-avatar {
+    background: var(--bg-button-primary);
+}
+
+.da-equipo-card h3 {
+    max-width: 100%;
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Para Tablet */
+@media (max-width: 992px) {
+    .da-equipo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Para Mobile */
+@media (max-width: 576px) {
+    .da-equipo {
+        padding: 55px 5%;
+    }
+
+    .da-equipo-header {
+        margin-bottom: 36px;
+    }
+
+    .da-equipo-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .da-equipo-header p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .da-equipo-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .da-equipo-card {
+        min-height: 160px;
+        padding: 25px 15px;
+    }
+
+    .da-equipo-avatar {
+        width: 68px;
+        height: 68px;
+        flex-basis: 68px;
+        font-size: 21px;
+    }
+
+    .da-equipo-card h3 {
+        font-size: 18px;
+    }
+}
+/* ==================== FIN ESTILOS DE DAVID ============================== */
